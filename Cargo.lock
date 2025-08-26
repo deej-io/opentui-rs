@@ -152,7 +152,10 @@ dependencies = [
 
 [[package]]
 name = "opentui"
-version = "0.1.0"
+version = "0.0.0"
+dependencies = [
+ "opentui-sys",
+]
 
 [[package]]
 name = "opentui-sys"
