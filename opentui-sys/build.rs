@@ -58,9 +58,12 @@ fn build_zig(vendored_dir: &Path, _name: &str) {
     };
 
     let out_dir = PathBuf::from(env::var("OUT_DIR").expect("OUT_DIR env var not set"));
-    let install_prefix = out_dir;
+    let install_prefix = out_dir.clone();
 
     fs::create_dir_all(&install_prefix).expect("Failed to create install prefix directory");
+
+    let zig_cache_dir = out_dir.join("zig-cache");
+    fs::create_dir_all(&zig_cache_dir).expect("Failed to create zig cache directory");
 
     println!(
         "cargo:error=Building Zig library for target: {} ({})",
@@ -71,6 +74,8 @@ fn build_zig(vendored_dir: &Path, _name: &str) {
     cmd.arg("build")
         .arg(format!("-Doptimize={}", optimize_mode))
         .arg(format!("-Dtarget={}", zig_target))
+        .arg("--cache-dir")
+        .arg(zig_cache_dir.display().to_string())
         .arg("-p")
         .arg(install_prefix.display().to_string())
         .current_dir(&zig_root);
