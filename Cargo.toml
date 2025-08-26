@@ -2,6 +2,12 @@
 name = "opentui"
 version = "0.0.0"
 edition = "2024"
+description = "High-level API for the sst/opentui core library"
+authors.workspace = true
+license.workspace = true
+keywords.workspace = true
+repository.workspace = true
+homepage.workspace = true
 
 [dependencies]
 opentui-sys = { path = "opentui-sys", version = "0.1.0" }
@@ -9,3 +15,10 @@ opentui-sys = { path = "opentui-sys", version = "0.1.0" }
 [workspace]
 resolver = "3"
 members = ["opentui-sys"]
+
+[workspace.package]
+authors = ["Daniel Rollins <me@deej.io>"]
+license = "MIT"
+keywords = ["tui"]
+repository = "https://github.com/deej-io/opentui-rs"
+homepage = "https://github.com/deej-io/opentui-rs"

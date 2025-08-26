@@ -2,6 +2,12 @@
 name = "opentui-sys"
 version = "0.1.0"
 edition = "2024"
+description = "Bindings to the sst/opentui core zig library C ABI"
+authors.workspace = true
+license.workspace = true
+keywords.workspace = true
+repository.workspace = true
+homepage.workspace = true
 
 [package.metadata.upstream]
 name   = "opentui"
