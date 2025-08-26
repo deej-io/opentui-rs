@@ -3,4 +3,14 @@ name = "opentui-sys"
 version = "0.1.0"
 edition = "2024"
 
+[package.metadata.upstream]
+name   = "opentui"
+repo   = "https://github.com/sst/opentui"
+commit = "b02eb34"
+path   = "vendor/opentui"
+
 [dependencies]
+
+[build-dependencies]
+toml = { version = "0.9.5", features = ["parse"] }
+bindgen = "0.72"

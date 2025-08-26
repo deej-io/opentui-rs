@@ -1,0 +1,3 @@
+[submodule "opentui-sys/vendor/opentui"]
+	path = opentui-sys/vendor/opentui
+	url = ../../sst/opentui
